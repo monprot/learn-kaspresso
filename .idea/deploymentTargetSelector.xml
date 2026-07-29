@@ -13,19 +13,19 @@
         </DropdownSelection>
         <DialogSelection />
       </SelectionState>
-      <SelectionState runConfigName="selectAvatar_andNavigateToNameScreen()">
+      <SelectionState runConfigName="LoginFlowTest (1)">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="checkNameEditScreen()">
+      <SelectionState runConfigName="FeedCardsTest">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="checkAvatarError()">
+      <SelectionState runConfigName="useSharedStep()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="fullLogin_fromAvatarToFeed()">
+      <SelectionState runConfigName="checkFeedCards()">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
-      <SelectionState runConfigName="loginToFeed()">
+      <SelectionState runConfigName="TeaCatalogScrollTest">
         <option name="selectionMode" value="DROPDOWN" />
       </SelectionState>
     </selectionStates>
