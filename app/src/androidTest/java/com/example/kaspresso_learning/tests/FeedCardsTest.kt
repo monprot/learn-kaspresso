@@ -9,8 +9,7 @@ import org.junit.Test
 class FeedCardsTest : BaseTestCase() {
 
     @Test
-    fun checkFeedCards() {
-        run {
+    fun checkFeedCards() = run {
             step("Авторизация и переход к фиду через общий шаг") {
                 LoginSharedSteps.login()
             }
@@ -49,5 +48,4 @@ class FeedCardsTest : BaseTestCase() {
             }
         }
     }
-}
 

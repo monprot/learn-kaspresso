@@ -62,4 +62,17 @@ object FeedSteps {
             }
         }
     }
+
+    fun assertProfileButtonDisplayed () {
+        FeedScreen.profileButton.assertIsDisplayed()
+    }
+
+    fun clickProfileButton () {
+        FeedScreen {
+            profileButton {
+                assertIsDisplayed()
+                performClick()
+            }
+        }
+    }
 }

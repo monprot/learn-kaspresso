@@ -47,6 +47,16 @@ object TeaSelectSteps {
         }
     }
 
+    fun clickTeaItem(id: Int, teaName: String) {
+        TeaSelectScreen {
+            with(teaItem(id)) {
+                assertIsDisplayed()
+                assertTextEquals(teaName)
+                performClick()
+            }
+        }
+    }
+
     @OptIn(ExperimentalTestApi::class)
     fun scrollTealistToNode(teaName: String) {
         TeaSelectScreen {

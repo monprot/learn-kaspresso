@@ -44,4 +44,12 @@ object FeedScreen : ComposeScreen<FeedScreen> () {
         hasTestTag(Tags.FEED_POST_VOLUME)
         hasAnySibling(matchTag(Tags.FEED_POST_AUTHOR_NAME) and matchText(authorName))
     }
+
+    val profileButton: KNode = child {
+        hasTestTag(Tags.NAV_PROFILE_BUTTON)
+    }
+
+    val feedButton: KNode = child {
+        hasTestTag(Tags.NAV_FEED_BUTTON)
+    }
 }
