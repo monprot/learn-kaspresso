@@ -18,7 +18,11 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.testTag
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
@@ -166,6 +170,7 @@ private fun BottomNav(navController: NavHostController, feedRoute: String, profi
                     }
                 }
             },
+            modifier = Modifier.testTag(Tags.NAV_FEED_BUTTON),
             icon = { Icon(Icons.Default.Home, contentDescription = "Лента") },
             label = { Text("Лента") }
         )
@@ -178,6 +183,7 @@ private fun BottomNav(navController: NavHostController, feedRoute: String, profi
                     }
                 }
             },
+            modifier = Modifier.semantics{testTag = Tags.NAV_PROFILE_BUTTON},
             icon = { Icon(Icons.Default.Person, contentDescription = "Профиль") },
             label = { Text("Профиль") }
         )

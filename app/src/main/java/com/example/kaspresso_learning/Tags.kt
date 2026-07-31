@@ -58,4 +58,8 @@ object Tags {
     const val PROFILE_HISTORY_ITEM = "profile_history_item"     // + "_$index"
     const val PROFILE_LOGOUT = "profile_logout"
     const val PROFILE_EMPTY = "profile_empty_text"
+
+    // Navigation Bar
+    const val NAV_FEED_BUTTON = "nav_feed_button"
+    const val NAV_PROFILE_BUTTON = "nav_profile_button"
 }
