@@ -32,6 +32,14 @@ object AvatarSelectSteps {
         AvatarSelectScreen.nextButton.assertIsDisplayed()
     }
 
+    fun assertScreenDisplayed() {
+        AvatarSelectScreen {
+            container {
+                assertIsDisplayed()
+            }
+        }
+    }
+
     fun assertErrorDisplayed(expectedText: String) {
         AvatarSelectScreen {
             error {

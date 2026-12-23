@@ -17,4 +17,8 @@ object AvatarSelectScreen : ComposeScreen<AvatarSelectScreen>() {
     fun avatar(index: Int): KNode = child {
         hasTestTag("${Tags.AVATAR_ICON}_$index")
     }
+
+    val container: KNode = child {
+        hasTestTag(Tags.AVATAR_CONTAINER)
+    }
 }
