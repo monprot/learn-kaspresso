@@ -49,4 +49,13 @@ object FeedScreen : ComposeScreen<FeedScreen>() {
         hasTestTag(Tags.FEED_POST_VESSEL)
         hasAnySibling(matchText(authorName) and matchTag(Tags.FEED_POST_AUTHOR_NAME))
     }
+
+    fun infusionsOnCard(authorName: String): KNode = child {
+        hasTestTag(Tags.FEED_POST_INFUSIONS)
+        hasAnySibling(matchText(authorName) and matchTag(Tags.FEED_POST_AUTHOR_NAME))
+    }
+
+    val profileTab: KNode = child {
+        hasText("Профиль")
+    }
 }

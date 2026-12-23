@@ -38,7 +38,8 @@ object FeedSteps {
         expectedTeaType: String,
         expectedWeight: String,
         expectedVolume: String,
-        expectedVessel: String
+        expectedVessel: String,
+        expectedInfusions: String? = null
     ) {
         FeedScreen.feedList.performScrollToNode(matchText(authorName))
 
@@ -63,11 +64,26 @@ object FeedSteps {
                 assertIsDisplayed()
                 assertTextEquals(expectedVessel)
             }
+            expectedInfusions?.let {
+                with(infusionsOnCard(authorName)) {
+                    assertIsDisplayed()
+                    assertTextEquals(it)
+                }
+            }
         }
     }
     fun clickSelectTea() {
         NewBrewingScreen {
             selectTeaButton {
+                assertIsDisplayed()
+                performClick()
+            }
+        }
+    }
+
+    fun openProfile() {
+        FeedScreen {
+            profileTab {
                 assertIsDisplayed()
                 performClick()
             }

@@ -9,4 +9,33 @@ object NewBrewingScreen : ComposeScreen<NewBrewingScreen>() {
     val selectTeaButton: KNode = child {
         hasTestTag(Tags.BREWING_SELECT_TEA)
     }
+
+    val selectedTeaName: KNode = child {
+        hasTestTag(Tags.BREWING_SELECTED_TEA_NAME)
+    }
+
+    val weightField: KNode = child {
+        hasTestTag(Tags.BREWING_WEIGHT)
+    }
+
+    val volumeField: KNode = child {
+        hasTestTag(Tags.BREWING_VOLUME)
+    }
+
+    val vesselGaiwanChip: KNode = child {
+        hasTestTag(Tags.BREWING_VESSEL_GAIWAN)
+    }
+
+    val infusionsDropdown: KNode = child {
+        hasTestTag(Tags.BREWING_INFUSIONS)
+    }
+
+    val saveButton: KNode = child {
+        hasTestTag(Tags.BREWING_SAVE)
+    }
+
+    fun infusionsItem(index: Int): KNode = child {
+        hasTestTag("${Tags.BREWING_INFUSIONS_ITEM}_$index")
+    }
+
 }
