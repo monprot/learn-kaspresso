@@ -41,6 +41,7 @@ dependencies {
     implementation(libs.appcompat)
     implementation(libs.composeNavigation)
     implementation(libs.material)
+    implementation(libs.androidx.compose.remote.creation.core)
     implementation(libs.composeRuntimeLiveData)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
